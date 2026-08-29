@@ -17,6 +17,7 @@ feel free to send a pull request to this repo.
 - [Image Generation](#image-generation)
 - [Video Generation](#video-generation)
 - [Audio generation](#audio-generation)
+- [Software Testing](#software-testing)
 
 
 
@@ -52,3 +53,7 @@ feel free to send a pull request to this repo.
 ### Audio Generation
 
 - [Udio](https://udio.com) Udio is an AI model that produces music or audio based text prompts
+
+### Software Testing
+
+- [Agent QA](https://github.com/vostride/agent-qa) A source-available framework for evaluating AI agents on repeatable browser and mobile tasks, with trajectory capture and pass/fail assertions. The package itself has no software fee for permitted use; configured model, browser, or device providers may charge.
